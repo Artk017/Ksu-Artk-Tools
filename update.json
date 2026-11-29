@@ -1,6 +1,6 @@
 {
-    "version":  "v2.17",
-    "versionCode":  370,
-    "zipUrl":  "https://github.com/Artk017/Ksu-Artk-Tools/releases/download/v2.17/artk_tools_v2.17.zip",
-    "changelog":  "常规更新"
+    "version":  "v2.20",
+    "versionCode":  373,
+    "zipUrl":  "https://github.com/Artk017/Ksu-Artk-Tools/releases/download/v2.20/artk_tools_v2.20.zip",
+    "changelog":  "移除界面中的说明性小字提示，仅保留状态与操作反馈"
 }
