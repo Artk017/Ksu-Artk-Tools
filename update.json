@@ -1,6 +1,6 @@
 {
-    "version":  "v2.20",
-    "versionCode":  373,
-    "zipUrl":  "https://github.com/Artk017/Ksu-Artk-Tools/releases/download/v2.20/artk_tools_v2.20.zip",
-    "changelog":  "移除界面中的说明性小字提示，仅保留状态与操作反馈"
+    "version":  "v2.22",
+    "versionCode":  376,
+    "zipUrl":  "https://github.com/Artk017/Ksu-Artk-Tools/releases/download/v2.22/artk_tools_v2.22.zip",
+    "changelog":  "检测/查杀进行中可点击「停止」终止任务，并清理锁文件与后台进程"
 }
